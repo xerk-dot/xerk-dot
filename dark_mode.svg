@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" font-family="Andale Mono,AndaleMono,Consolas,monospace" width="975px" height="550px" font-size="16px">
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" font-family="Andale Mono,AndaleMono,Consolas,monospace" width="975px" height="590px" font-size="16px">
 <style>
 .keyColor {fill: #ffa657;}
 .valueColor {fill: #a5d6ff;}
@@ -8,9 +8,9 @@
 text, tspan {white-space: pre;}
 </style>
 
-<rect width="970px" height="530px" fill="#161b22" rx="15"/>
+<rect width="970px" height="570px" fill="#161b22" rx="15"/>
 
-<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<text x="15" y="30" fill="#c9d1d9" class="ascii" xml:space="preserve">
 <tspan x="15" y="30">    ____       _</tspan>
 <tspan x="15" y="50"> | __\_\_o____/_|</tspan>
 <tspan x="15" y="70">&lt;[___\_\_-----&lt;</tspan>
@@ -31,22 +31,34 @@ text, tspan {white-space: pre;}
 <tspan x="15" y="370">                         /o \_  </tspan>
 </text>
 
-<text x="370" y="30" fill="#c9d1d9">
+<text x="370" y="30" fill="#c9d1d9" xml:space="preserve">
 <tspan x="370" y="30">xerk@dot</tspan>
 <tspan x="370" y="50">——————</tspan>
-<tspan x="370" y="90" class="keyColor">frontend</tspan>: <tspan class="valueColor">React has been a disaster for webdev</tspan>
-<tspan x="370" y="110" class="keyColor">compute</tspan>: <tspan class="valueColor">Not the bottleneck. Data-intensive apps are</tspan>
-<tspan x="370" y="130" class="keyColor">tech debt</tspan>: <tspan class="valueColor">Not debt if it never gets paid back</tspan>
-<tspan x="370" y="150" class="keyColor">k8s</tspan>: <tspan class="valueColor">Solved Google's problems, not yours!</tspan>
-<tspan x="370" y="170" class="keyColor">observability</tspan>: <tspan class="valueColor">Shouldn't cost more than what it monitors</tspan>
-<tspan x="370" y="210" class="keyColor">scrum</tspan>: <tspan class="valueColor">Few standups. Rare ceremonies. Tons of 1-on-1s.</tspan>
-<tspan x="370" y="230" class="keyColor">agile</tspan>: <tspan class="valueColor">The manifesto should have been a warning</tspan>
-<tspan x="370" y="250" class="keyColor">leadership</tspan>: <tspan class="valueColor">The best leaders never wanted to lead</tspan>
-<tspan x="370" y="270" class="keyColor">job security</tspan>: <tspan class="valueColor">When no one wants to do your work</tspan>
-<tspan x="370" y="290" class="keyColor">resignation</tspan>: <tspan class="valueColor">If you don't learn or earn, leave</tspan>
-<tspan x="370" y="310" class="keyColor">sadness</tspan>: <tspan class="valueColor">The greatest harm is your thoughts unguarded</tspan>
-<tspan x="370" y="330" class="keyColor">empathy</tspan>: <tspan class="valueColor">The only thing that keeps strong teams together</tspan>
-<tspan x="370" y="350" class="keyColor">seniority</tspan>: <tspan class="valueColor">Good years build wealth, bad years build character</tspan>
+<tspan x="370" y="90" class="keyColor">frontend</tspan>: <tspan class="valueColor">react has been a disaster for webdev</tspan>
+<tspan x="370" y="110" class="keyColor">compute</tspan>: <tspan class="valueColor">cycles are cheap; data movement is the bottleneck</tspan>
+<tspan x="370" y="130" class="keyColor">tech debt</tspan>: <tspan class="valueColor">interest compounds, principal gets rolled over</tspan>
+<tspan x="370" y="150" class="keyColor">k8s</tspan>: <tspan class="valueColor">solved google's problems, not yours!</tspan>
+<tspan x="370" y="170" class="keyColor">observability</tspan>: <tspan class="valueColor">keep it cheaper than the thing it watches</tspan>
+<tspan x="370" y="210" class="keyColor">scrum</tspan>: <tspan class="valueColor">few standups. rare ceremonies. tons of 1-on-1s.</tspan>
+<tspan x="370" y="230" class="keyColor">agile</tspan>: <tspan class="valueColor">the manifesto should have been a warning</tspan>
+<tspan x="370" y="250" class="keyColor">leadership</tspan>: <tspan class="valueColor">the best leaders never wanted to lead</tspan>
+<tspan x="370" y="270" class="keyColor">job security</tspan>: <tspan class="valueColor">own the work everyone else avoids</tspan>
+<tspan x="370" y="290" class="keyColor">resignation</tspan>: <tspan class="valueColor">stay to learn or earn; otherwise leave</tspan>
+<tspan x="370" y="310" class="keyColor">sadness</tspan>: <tspan class="valueColor">the greatest harm is your thoughts unguarded</tspan>
+<tspan x="370" y="330" class="keyColor">empathy</tspan>: <tspan class="valueColor">the only thing that keeps strong teams together</tspan>
+<tspan x="370" y="350" class="keyColor">seniority</tspan>: <tspan class="valueColor">good years build wealth, bad years build character</tspan>
+</text>
+
+<text x="15" y="390" xml:space="preserve">
+<tspan x="15" y="390" fill="#8b949e">         .  </tspan><tspan fill="#f0f6fc">/\                    </tspan><tspan fill="#8b949e">.                    </tspan><tspan fill="#c9d1d9">*                </tspan><tspan fill="#8b949e">.</tspan>
+<tspan x="15" y="410" fill="#f0f6fc">           /  \            </tspan><tspan fill="#8b949e">+                                  </tspan><tspan fill="#6e7781">\/\/</tspan><tspan fill="#8b949e">.</tspan>
+<tspan x="15" y="430" fill="#8b949e">      .  </tspan><tspan fill="#7e8792">_/    \_/|                                                                     </tspan><tspan fill="#8b949e">.</tspan>
+<tspan x="15" y="450" fill="#717a84">        /         |     </tspan><tspan fill="#373f4a">/\          </tspan><tspan fill="#717a84">_______  </tspan><tspan fill="#8b949e">.             </tspan><tspan fill="#717a84">/\           </tspan><tspan fill="#373f4a">/\</tspan>
+<tspan x="15" y="470" fill="#646d77">       /          |    </tspan><tspan fill="#373f4a">/  \        </tspan><tspan fill="#646d77">/       \              /  \__/\     </tspan><tspan fill="#373f4a">/  \</tspan>
+<tspan x="15" y="490" fill="#58616a">    /\/           |   </tspan><tspan fill="#373f4a">/    \      </tspan><tspan fill="#58616a">/         \          /\/        \   </tspan><tspan fill="#373f4a">/    \     </tspan><tspan fill="#58616a">/\</tspan>
+<tspan x="15" y="510" fill="#4d555e">   /              |  </tspan><tspan fill="#373f4a">/      \    </tspan><tspan fill="#4d555e">/           \   </tspan><tspan fill="#2f7a4f">^</tspan><tspan fill="#3d8f5e">^   </tspan><tspan fill="#4d555e">/            \ </tspan><tspan fill="#373f4a">/      \   </tspan><tspan fill="#4d555e">/  \   </tspan><tspan fill="#2f7a4f">^</tspan><tspan fill="#3d8f5e">^ ^</tspan><tspan fill="#2f7a4f">^</tspan>
+<tspan x="15" y="530" fill="#434a52">__/                \____________/             \______/              \__________/    \_________</tspan>
+<tspan x="15" y="550" fill="#36617d">~~~~  ~~~~~~~   ~~</tspan><tspan fill="#58a6ff">~  </tspan><tspan fill="#36617d">~~~~~~~~  ~~~~   ~~~~~~  ~~~~~~~~~   ~~~~  ~~~~~</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#36617d">~   ~~~~~  ~~~~~~~</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#36617d">~</tspan>
 </text>
 
 </svg>
