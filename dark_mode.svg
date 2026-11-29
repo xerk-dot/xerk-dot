@@ -34,20 +34,19 @@ text, tspan {white-space: pre;}
 <text x="370" y="30" fill="#c9d1d9">
 <tspan x="370" y="30">xerk@dot</tspan>
 <tspan x="370" y="50">——————</tspan>
-<tspan x="370" y="90" class="keyColor">Frontend</tspan>: <tspan class="valueColor">React has been a disaster for webdev</tspan>
-<tspan x="370" y="110" class="keyColor">Compute</tspan>: <tspan class="valueColor">Not the bottleneck. Data-intensive apps are</tspan>
-<tspan x="370" y="130" class="keyColor">Tech Debt</tspan>: <tspan class="valueColor">Not debt if it never gets paid back</tspan>
-<tspan x="370" y="150" class="keyColor">K8s</tspan>: <tspan class="valueColor">Solved Google's problems, not yours!</tspan>
-<tspan x="370" y="170" class="keyColor">Observability</tspan>: <tspan class="valueColor">Shouldn't cost more than what it monitors</tspan>
-<tspan x="370" y="190" class="keyColor">AI</tspan>: <tspan class="valueColor">Apparently the only thing keeping society functioning</tspan>
-<tspan x="370" y="230" class="keyColor">Scrum</tspan>: <tspan class="valueColor">Few standups. Rare ceremonies. Tons of 1-on-1s.</tspan>
-<tspan x="370" y="250" class="keyColor">Agile</tspan>: <tspan class="valueColor">The manifesto should have been a warning</tspan>
-<tspan x="370" y="270" class="keyColor">Leadership</tspan>: <tspan class="valueColor">The best leaders never wanted to lead</tspan>
-<tspan x="370" y="290" class="keyColor">Job Security</tspan>: <tspan class="valueColor">When no one wants to do your work</tspan>
-<tspan x="370" y="310" class="keyColor">Resignation</tspan>: <tspan class="valueColor">If you don't learn or earn, leave</tspan>
-<tspan x="370" y="330" class="keyColor">Sadness</tspan>: <tspan class="valueColor">The greatest harm is your thoughts unguarded</tspan>
-<tspan x="370" y="350" class="keyColor">Empathy</tspan>: <tspan class="valueColor">The only thing that keeps strong teams together</tspan>
-<tspan x="370" y="370" class="keyColor">Seniority</tspan>: <tspan class="valueColor">Good years build wealth, bad years build character</tspan>
+<tspan x="370" y="90" class="keyColor">frontend</tspan>: <tspan class="valueColor">React has been a disaster for webdev</tspan>
+<tspan x="370" y="110" class="keyColor">compute</tspan>: <tspan class="valueColor">Not the bottleneck. Data-intensive apps are</tspan>
+<tspan x="370" y="130" class="keyColor">tech debt</tspan>: <tspan class="valueColor">Not debt if it never gets paid back</tspan>
+<tspan x="370" y="150" class="keyColor">k8s</tspan>: <tspan class="valueColor">Solved Google's problems, not yours!</tspan>
+<tspan x="370" y="170" class="keyColor">observability</tspan>: <tspan class="valueColor">Shouldn't cost more than what it monitors</tspan>
+<tspan x="370" y="210" class="keyColor">scrum</tspan>: <tspan class="valueColor">Few standups. Rare ceremonies. Tons of 1-on-1s.</tspan>
+<tspan x="370" y="230" class="keyColor">agile</tspan>: <tspan class="valueColor">The manifesto should have been a warning</tspan>
+<tspan x="370" y="250" class="keyColor">leadership</tspan>: <tspan class="valueColor">The best leaders never wanted to lead</tspan>
+<tspan x="370" y="270" class="keyColor">job security</tspan>: <tspan class="valueColor">When no one wants to do your work</tspan>
+<tspan x="370" y="290" class="keyColor">resignation</tspan>: <tspan class="valueColor">If you don't learn or earn, leave</tspan>
+<tspan x="370" y="310" class="keyColor">sadness</tspan>: <tspan class="valueColor">The greatest harm is your thoughts unguarded</tspan>
+<tspan x="370" y="330" class="keyColor">empathy</tspan>: <tspan class="valueColor">The only thing that keeps strong teams together</tspan>
+<tspan x="370" y="350" class="keyColor">seniority</tspan>: <tspan class="valueColor">Good years build wealth, bad years build character</tspan>
 </text>
 
 </svg>
